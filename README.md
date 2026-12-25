@@ -1,4 +1,5 @@
 # Technica 2025
+### Ember Ipek
 # 11/15/2025
 Self-driving vehicles sometimes suddenly brake for small objects, animals, and even shadows, putting lives of passengers in danger. Proposed solution is to build a CNN based on LeNet and train a ML model on CIFAR-10 dataset: {airplane, automobile, bird, cat, deer, dog, frog, horse, ship, truck}. When collision is imminent, use model to detect the type of object and decide whether to override braking based on the size of the object. CIFAR-10 used as a proxy dataset due to time constraints but can be modified for custom dataset to train for harmless vs dangerous objects.
 Algorithm will consider {bird, cat, dog, frog} to be small objects and {airplane, automobile, deer, horse, ship, truck} to be large objects.
